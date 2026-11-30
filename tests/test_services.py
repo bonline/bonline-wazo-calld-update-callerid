@@ -5,8 +5,9 @@ import pytest
 import requests
 from ari.exceptions import ARINotFound, ARIServerError
 from wazo_amid_client.exceptions import AmidProtocolError
+from wazo_calld.plugins.applications.exceptions import NoSuchCall
 
-from bonline_wazo_calld_update_callerid.exceptions import NoSuchCall, UpdateCallerIDError
+from bonline_wazo_calld_update_callerid.exceptions import UpdateCallerIDError
 from bonline_wazo_calld_update_callerid.services import UpdateCallerIDService
 
 CALL_ID = '1700000000.123'
