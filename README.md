@@ -3,7 +3,7 @@
 ## Installation
 Install using wazo-plugind-cli directly from the GitHub repo:
 
-`sudo wazo-plugind-cli -c "install git https://github.com/bonline/bonline-wazo-calld-update-callerid --ref master"`
+`sudo wazo-plugind-cli -c "install git https://github.com/bonline/bonline-wazo-calld-update-callerid --ref main"`
 
 We can change the ref to point to the branch we want to use, eg testing.
 
@@ -19,3 +19,12 @@ To uninstall the plugin, we should use the plugin name like so:
 ## Troubleshooting
 
 Output will appear in the calld logs, in `/var/log/wazo-calld.log`.
+
+
+## Tests
+
+```
+python3 -m venv .venv
+.venv/bin/pip install -r test-requirements.txt
+.venv/bin/pytest
+```
