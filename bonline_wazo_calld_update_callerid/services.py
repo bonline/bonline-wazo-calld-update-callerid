@@ -2,9 +2,10 @@ import logging
 
 from ari.exceptions import ARINotFound
 from wazo_amid_client.exceptions import AmidProtocolError
+from wazo_calld.plugins.applications.exceptions import NoSuchCall
 from xivo.rest_api_helpers import APIException
 
-from .exceptions import NoSuchCall, UpdateCallerIDError
+from .exceptions import UpdateCallerIDError
 
 logger = logging.getLogger(__name__)
 
