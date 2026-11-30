@@ -8,6 +8,14 @@ paths:
       responses:
         '204':
           description: Update sent successfully
+        '404':
+          description: The call has ended (error_id "no-such-call")
+          schema:
+            $ref: '#/definitions/Error'
+        '500':
+          description: The caller ID could not be updated
+          schema:
+            $ref: '#/definitions/Error'
 definitions:
   CallerIdUpdate:
     type: object
