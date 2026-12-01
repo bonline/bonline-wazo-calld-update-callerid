@@ -1,0 +1,10 @@
+https://github.com/rsichnyi/swagger-py/archive/master.zip  # PyPI swaggerpy is Python 2 only; same source as wazo-calld
+https://github.com/wazo-platform/ari-py/archive/master.zip
+https://github.com/wazo-platform/wazo-lib-rest-client/archive/master.zip
+https://github.com/wazo-platform/wazo-amid-client/archive/master.zip
+https://github.com/wazo-platform/xivo-lib-python/archive/master.zip
+https://github.com/wazo-platform/wazo-calld/archive/master.zip
+marshmallow
+pytest
+pyyaml
+requests
